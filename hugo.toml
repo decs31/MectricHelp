@@ -12,6 +12,10 @@ pluralizeListTitles = false
   disableInlineCopyToClipBoard = true
   disableLandingPageButton = false
   collapsibleMenu=true
+  # Pages with "hidden: true" are reachable by direct link only
+  disableSearchHiddenPages = true
+  disableSeoHiddenPages = true
+  disableTagHiddenPages = true
 
 [[params.themeVariant]]
   identifier = 'relearn-dark'
