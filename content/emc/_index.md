@@ -1,6 +1,5 @@
 ---
 title: "EmC"
-draft: true
 weight: 5
 params:
     menuPre: '<i class="fa-solid fa-code"></i> '
