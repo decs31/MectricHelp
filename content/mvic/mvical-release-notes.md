@@ -19,5 +19,6 @@ The first release of MVICal, Mectric's app for the MVIC, in place of MectriCal f
  - PC logging, with plots, overlays, video in time with the log, maths channels and CSV export.
  - The EmC editor, with scripts compiled for and managed on the MVIC. Writing scripts to an MVIC needs an EmC Licence on a MecNet account.
  - Install Key, for the MVIC's feature keys.
+ - AI Agents, in Options: your own AI agent, such as Claude Desktop, can answer questions from the help, read your cals, logs and live data, make layouts and write scripts. It can change a calibration only if you allow it, and changes to an open MVIC wait for you to press Apply. Off by default, and MVICal doesn't include an AI agent.
  - Firmware updates, with the cal backed up first, and recovery of an MVIC left in its bootloader.
  - English, German, French, Croatian, Japanese and Polish.
